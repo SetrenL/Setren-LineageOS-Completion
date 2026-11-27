@@ -1,5 +1,12 @@
 # 更新记录
 
+## 0.4.0
+
+- 新增 Keybox 自动更新与管理卡片（需要 Root 权限），支持定时后台更新、手动更新、检测当前证书状态和本地导入 `keybox.xml`。
+- 支持自动探测 TrickyStore 与 OhMyKeymint 目标路径，并在写入后自动触发 OhMyKeymint 热重载。
+- 写入前严格校验 X.509 证书链、有效期、根证书类型及 Google CRL 吊销状态，避免覆盖为过期或已吊销证书。
+- 新增本地自签 EC (P-256) + RSA (2048) 三级证书链生成功能（PKCS#1 / SEC1 格式，兼容 OhMyKeymint）。
+
 ## 0.3.0
 
 - 更名为“Setren的LineageOS补全计划”，使用作者提供的头像图标。

@@ -96,6 +96,43 @@
                 <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
                     android:orientation="vertical" android:padding="20dp">
                     <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/keybox_auto_update" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:minHeight="48dp"
+                        android:text="@string/lineage_keybox" android:textAppearance="@style/TextAppearance.Material3.TitleMedium" />
+                    <TextView android:id="@+id/keybox_status" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:layout_marginTop="4dp"
+                        android:text="@string/lineage_keybox_summary_default"
+                        android:textColor="?attr/colorOnSurfaceVariant"
+                        android:textAppearance="@style/TextAppearance.Material3.BodyMedium" />
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/keybox_update_now" style="@style/Widget.Material3Expressive.Button.TonalButton"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp" android:text="@string/lineage_keybox_update_now" />
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/keybox_inspect" style="@style/Widget.Material3Expressive.Button.TonalButton"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp" android:text="@string/lineage_keybox_inspect" />
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/keybox_import_local" style="@style/Widget.Material3Expressive.Button.TextButton"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp" android:text="@string/lineage_keybox_import_local" />
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/keybox_generate_local" style="@style/Widget.Material3Expressive.Button.TextButton"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:text="@string/lineage_keybox_generate_local" />
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/keybox_settings" style="@style/Widget.Material3Expressive.Button.TextButton"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:text="@string/lineage_keybox_settings" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" app:cardBackgroundColor="?attr/colorSurfaceContainerLow"
+                app:cardElevation="0dp" app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.UniversalAuth.Section">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="20dp">
+                    <com.google.android.material.materialswitch.MaterialSwitch
                         android:id="@+id/hide_launcher_icon" android:layout_width="match_parent"
                         android:layout_height="wrap_content" android:minHeight="48dp"
                         android:text="@string/lineage_hide_icon" android:textAppearance="@style/TextAppearance.Material3.TitleMedium" />
