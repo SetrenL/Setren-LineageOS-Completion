@@ -4,5 +4,18 @@ AOSP contributors; Apache-2.0) and RecentsLock (Copyright 2026 Setren; MIT).
 Integration changes: independent application ID and authentication broadcast /
 permission names; unified opt-in settings and LSPosed dispatcher; unchanged
 RecentsLock implementation; experimental event-driven temporary wake brightness; configurable per-session
-AOD timeout via SystemUI DozeMachine and AlarmManager.
+AOD timeout via SystemUI DozeMachine and AlarmManager; Keybox auto-update,
+X.509/Google CRL validation, local self-signed EC/RSA chain generation, and
+TrickyStore/OhMyKeymint target integration.
 Recognition libraries remain proprietary and are not distributed here.
+
+Third-party design references (clean-room Java reimplementations):
+- Alan-qwq/TrickyStoreHelper (Copyright (c) 2026 Alan; MIT): referenced for
+  remote Keybox source URLs, decoding pipeline design, and update workflow.
+- eltavine/Duck-ToolBox (Copyright (c) 2026 Eltavine (尉迟栩澜); MIT):
+  referenced for local self-signed EC/RSA Keybox generation concept.
+
+External runtime Keybox sources (Yurii0307/yurikey,
+KOWX712/Tricky-Addon-Update-Target-List, MeowDump/MeowDump) and optional runtime
+integration targets (TrickyStore, OhMyKeymint) are neither bundled nor
+redistributed in this repository or APK.
